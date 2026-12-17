@@ -2,6 +2,7 @@
 title: Why DataCo orders arrive late
 description: Most late deliveries in the DataCo Supply Chain dataset come from unrealistic shipping promises, not slow regions.
 ---
+Dataset source: [DataCo Smart Supply Chain on Kaggle](https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis).
 
 I looked at the DataCo Supply Chain dataset from Kaggle to understand why so many orders arrive late. The raw file has 180,519 rows (one per item), which comes down to 65,752 unique orders. After excluding 2,855 canceled orders, I analyzed the 62,897 delivered orders.
 
