@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cobaju · Irina Laifa Putri</title>
+  <meta name="description" content="An AI wardrobe assistant that builds outfit recommendations only from clothes you already own.">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header class="top">
+      <nav class="nav" aria-label="Page">
+        <a href="index.html">Irina Laifa Putri</a>
+        <a href="https://www.linkedin.com/in/irina-laifa/" rel="me noopener noreferrer" target="_blank">LinkedIn</a>
+        <a href="https://github.com/rinrinsmw" rel="me noopener noreferrer" target="_blank">GitHub</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <p class="back"><a href="index.html">Back</a></p>
+      <h1>Cobaju</h1>
+      <p class="when"><time datetime="2026-07">July 2026</time></p>
+      <div class="prose">
+        <p>An AI wardrobe assistant that builds outfit recommendations only from clothes you already own.</p>
+        <p>Cobaju is a solo project, the final project of my 2026 AI-Enabled Python Web Dev bootcamp. In the bootcamp’s Discord, it was chosen as Most Fun to Use.</p>
+        <p>You sign up and add clothes by hand or by photo. A vision model checks that the photo is a real photo of one garment, with two guardrail checks, and drafts a name, category, color, and description. You review and confirm.</p>
+        <p>Stylist chat suggests an outfit for an occasion using only owned items. The suggestion is checked with rule-based validation, plus an LLM Style Critic with at most one targeted repair. Nothing is saved until you click Save to Lookbook.</p>
+        <p>It also has semantic wardrobe search, a per-user wardrobe server with five tools, a prompt-injection and off-topic guard on chat, and background image processing.</p>
+        <p>Built with Python, FastAPI, SQLModel, Alembic, SQLite, JWT + Argon2, Celery + Redis, ChromaDB, the OpenAI Agents SDK via OpenRouter, and Langfuse. The interface is React 19, TypeScript, Vite, and Tailwind.</p>
+        <p>There is no live demo.</p>
+        <ul class="linklist">
+          <li>
+            <a href="https://github.com/rinrinsmw/cobaju" rel="noopener noreferrer" target="_blank">GitHub</a>
+            <span class="url">github.com/rinrinsmw/cobaju</span>
+          </li>
+        </ul>
+      </div>
+
+      <h2>Flow</h2>
+      <ol class="flow" aria-label="Upload, check, draft, confirm, stylist, critic, save">
+        <li>
+          <span class="name">Upload</span>
+          <span class="gloss">Photo, or by hand</span>
+        </li>
+        <li>
+          <span class="name">Check</span>
+          <span class="gloss">One real garment</span>
+        </li>
+        <li>
+          <span class="name">Draft</span>
+          <span class="gloss">Name, category, color, description</span>
+        </li>
+        <li>
+          <span class="name">Confirm</span>
+          <span class="gloss">You review</span>
+        </li>
+        <li>
+          <span class="name">Stylist</span>
+          <span class="gloss">Owned clothes only</span>
+        </li>
+        <li>
+          <span class="name">Critic</span>
+          <span class="gloss">At most one repair</span>
+        </li>
+        <li>
+          <span class="name">Save</span>
+          <span class="gloss">Save to Lookbook</span>
+        </li>
+      </ol>
+
+      <figure class="shot">
+        <img src="images/analysis.png" width="1600" height="901" alt="Add-piece screen after a photo is analyzed, with name, category, colour, and description ready to review.">
+        <figcaption>Photo in, details out: the user reviews and confirms each AI-detected field.</figcaption>
+      </figure>
+
+      <div class="figures">
+        <figure class="shot">
+          <img src="images/wardrobe.png" width="1600" height="901" alt="Wardrobe screen with three pieces: a dusty pink t-shirt, black drawstring shorts, and a light blue blouse.">
+        </figure>
+        <figure class="shot">
+          <img src="images/stylist.png" width="1600" height="901" alt="Stylist chat suggesting a dusty pink t-shirt and black shorts from the wardrobe.">
+        </figure>
+        <figure class="shot shot-left">
+          <img src="images/lookbook.png" width="1600" height="712" alt="Lookbook entry named Travel, with the dusty pink t-shirt and black shorts saved together.">
+        </figure>
+      </div>
+    </main>
+
+    <footer class="colophon">
+      <p>Irina Laifa Putri · Vancouver, BC</p>
+    </footer>
+  </div>
+</body>
+</html>

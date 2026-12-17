@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support Sorter · Irina Laifa Putri</title>
+  <meta name="description" content="A Python LLM support-ticket classifier with versioned evaluation, urgent-ticket routing, and dashboards.">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header class="top">
+      <nav class="nav" aria-label="Page">
+        <a href="index.html">Irina Laifa Putri</a>
+        <a href="https://www.linkedin.com/in/irina-laifa/" rel="me noopener noreferrer" target="_blank">LinkedIn</a>
+        <a href="https://github.com/rinrinsmw" rel="me noopener noreferrer" target="_blank">GitHub</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <p class="back"><a href="index.html">Back</a></p>
+      <h1>Support Sorter</h1>
+      <p class="when"><time datetime="2026-11">November 2026</time></p>
+      <div class="prose">
+        <p>A Python LLM support-ticket classifier with versioned evaluation, urgent-ticket routing, and dashboards.</p>
+        <p>It assigns one of eight categories and an urgency of High, Medium, or Low.</p>
+        <p>Tickets come from Google Sheets, and personal identifiers are masked. The LLM classifies using a versioned labeling guideline. The output is normalized and checked.</p>
+        <p>High-urgency tickets go via a Google Apps Script webhook to an <code>urgent_queue</code> tab, with 3 retries. Predictions are scored against a calibrated 50-ticket reference key. Results are in Streamlit and Tableau, and there is a FastAPI <code>POST /classify</code> endpoint.</p>
+      </div>
+
+      <div class="results">
+        <table>
+          <caption>Scored against a calibrated 50-ticket reference key.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Version</th>
+              <th scope="col">Category</th>
+              <th scope="col">Urgency</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">v1</th>
+              <td>88%</td>
+              <td>76%</td>
+            </tr>
+            <tr>
+              <th scope="row">v2</th>
+              <td>100%</td>
+              <td>88%</td>
+            </tr>
+            <tr>
+              <th scope="row">v3</th>
+              <td>98%</td>
+              <td>96%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <ul class="linklist">
+        <li>
+          <a href="https://github.com/rinrinsmw/support-sorter" rel="noopener noreferrer" target="_blank">GitHub</a>
+          <span class="url">github.com/rinrinsmw/support-sorter</span>
+        </li>
+        <li>
+          <a href="https://public.tableau.com/app/profile/irina.putri/viz/SupportSorter/Dashboard" rel="noopener noreferrer" target="_blank">Tableau</a>
+          <span class="url">public.tableau.com/<wbr>app/<wbr>profile/<wbr>irina.putri/<wbr>viz/<wbr>SupportSorter/<wbr>Dashboard</span>
+        </li>
+        <li>
+          <a href="https://support-sorter-gg2sa6uwnmw9tkitxgyay2.streamlit.app" rel="noopener noreferrer" target="_blank">Streamlit</a>
+          <span class="url">support-sorter-<wbr>gg2sa6uwnmw9tkitxgyay2<wbr>.streamlit.app</span>
+          <span class="quiet">It may take a moment to wake up.</span>
+        </li>
+      </ul>
+
+      <div class="figures">
+        <figure class="shot">
+          <img src="images/dashboard.png" width="1600" height="1000" alt="Support Sorter dashboard with urgency and category accuracy by version, plus accuracy by category and errors by type.">
+        </figure>
+      </div>
+    </main>
+
+    <footer class="colophon">
+      <p>Irina Laifa Putri · Vancouver, BC</p>
+    </footer>
+  </div>
+</body>
+</html>
