@@ -317,6 +317,14 @@ h2 {
   text-underline-offset: 3px;
 }
 
+.prose img {
+  display: block;
+  max-width: min(100%, 40rem);
+  margin: 0.75rem 0 1.1rem;
+  border: 1px solid var(--rule);
+  background: #f2f2f4;
+}
+
 .blog-empty {
   margin-top: 1.15rem;
 }
