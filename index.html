@@ -32,8 +32,9 @@
       <header class="page-header">
         <p class="kicker">Vancouver, BC</p>
         <h1>Irina Laifa Putri</h1>
-        <p>Hi, I'm Irina. I have a degree in accounting and have worked in Trust and Safety for about eight years. I started as a data reviewer, then became a trainer, then a quality analyst. Most recently I was Project Quality Assurance at ByteDance, where I looked after a project's quality from start to finish, from training to delivery, working with teams inside and outside the company. I tracked quality with measures like sampling accuracy, consistency between reviewers and error size, ran root cause analysis to separate unclear guidelines from individual mistakes, and worked with vendor teams toward project quality targets, usually around 90%.</p>
-        <p>Outside work, I like learning new things, and bootcamps are one way I do it. I've done two, one in full-stack JavaScript and one in AI-enabled Python web development. Neither was about data, but they changed how I saw my own work. I started using Google Apps Script to clean up raw data at my job. In one case, 27 annotators had labeled cases of about 40 videos each, and their answers came back as one JSON record per case. I wrote a script to give each video its own row, matched every label to the answer key, and could see how close each annotator was.</p>
+        <p class="tagline">Trust &amp; Safety · Quality Assurance · Operations — Authorized to work in Canada</p>
+        <p>Hi, I'm Irina. I have a degree in accounting and have worked in Trust and Safety for about eight years. I started as a content reviewer, then became a trainer, then a quality analyst. Most recently I was Project Quality Assurance at ByteDance, where I looked after a project's quality from start to finish, from training to delivery, working with teams inside and outside the company. I tracked quality with measures like sampling accuracy, consistency between reviewers and error size, ran root cause analysis to separate unclear guidelines from individual mistakes, and worked with vendor teams toward project quality targets, usually around 90%.</p>
+        <p>Outside work, I like learning new things, and bootcamps are one way I do it. I've done two, one in full-stack JavaScript and one in AI-enabled Python web development. Neither was about data, but they changed how I saw my own work. I started using Google Apps Script to clean up raw data at my job. In one case, 27 annotators had labeled cases of about 40 videos each, and their answers came back as one JSON record per case. I used AI-assisted Google Apps Script to give each video its own row, matched every label to the answer key, and could see how close each annotator was.</p>
       </header>
 
       <section id="projects" aria-labelledby="projects-title">
@@ -41,13 +42,19 @@
         <ul class="entry-list">
           <li>
             <a href="support-sorter.html">
-              <h3>Support Sorter</h3>
+              <span class="entry-main">
+                <h3>Support Sorter</h3>
+                <p class="entry-summary">AI-assisted LLM ticket classifier testing ambiguous labels across three guideline versions.</p>
+              </span>
               <time datetime="2026-11">November 2026</time>
             </a>
           </li>
           <li>
             <a href="cobaju.html">
-              <h3>Cobaju</h3>
+              <span class="entry-main">
+                <h3>Cobaju</h3>
+                <p class="entry-summary">AI wardrobe assistant built from clothes you already own (bootcamp award winner).</p>
+              </span>
               <time datetime="2026-07">July 2026</time>
             </a>
           </li>
@@ -61,7 +68,12 @@
           {% for post in site.posts %}
           <li>
             <a href="{{ post.url | relative_url }}">
-              <h3>{{ post.title }}</h3>
+              <span class="entry-main">
+                <h3>{{ post.title }}</h3>
+                {% if post.description %}
+                <p class="entry-summary">{{ post.description }}</p>
+                {% endif %}
+              </span>
               <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%B %Y' }}</time>
             </a>
           </li>
@@ -82,7 +94,7 @@
             <dd>
               <div class="work-block">
                 <p class="work-line">
-                  <span class="work-title">Bytedance · Project Quality Assurance (Linguistic Intelligence)</span>
+                  <span class="work-title">ByteDance · Project Quality Assurance (Linguistic Intelligence)</span>
                   <time class="work-when" datetime="2022-09/2026-07">September 2022 to July 2026</time>
                 </p>
                 <p class="work-where">Malaysia</p>
@@ -125,6 +137,10 @@
       <section id="contact" aria-labelledby="contact-title">
         <h2 id="contact-title">Contact</h2>
         <ul class="linklist">
+          <li>
+            <a href="mailto:irinalaifaa@gmail.com">Email</a>
+            <span class="url">irinalaifaa@gmail.com</span>
+          </li>
           <li>
             <a href="https://www.linkedin.com/in/irina-laifa/" rel="me noopener noreferrer" target="_blank">LinkedIn</a>
             <span class="url">linkedin.com/in/irina-laifa</span>
