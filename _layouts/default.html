@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  {% if page.description %}
+  <meta name="description" content="{{ page.description | escape }}">
+  {% endif %}
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header class="top">
+      <nav class="nav" aria-label="Page">
+        <a href="{{ '/' | relative_url }}">Irina Laifa Putri</a>
+        <a href="{{ '/blog/' | relative_url }}">Blog</a>
+        <a href="https://www.linkedin.com/in/irina-laifa/" rel="me noopener noreferrer" target="_blank">LinkedIn</a>
+        <a href="https://github.com/rinrinsmw" rel="me noopener noreferrer" target="_blank">GitHub</a>
+      </nav>
+    </header>
+
+    {{ content }}
+
+    <footer class="colophon">
+      <p>Irina Laifa Putri · Vancouver, BC</p>
+    </footer>
+  </div>
+</body>
+</html>
