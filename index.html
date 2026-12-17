@@ -1,3 +1,6 @@
+---
+---
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -51,15 +54,21 @@
         </ul>
       </section>
 
-      <!--
-        Selected writing would go here, after Selected work.
-        Left out until there is a real post. No placeholder titles.
-        <section aria-labelledby="writing-title">
-          <h2 id="writing-title">Selected writing</h2>
-          <ul class="entry-list">
-          </ul>
-        </section>
-      -->
+      {% if site.posts.size > 0 %}
+      <section id="writing" aria-labelledby="writing-title">
+        <h2 id="writing-title">Writing</h2>
+        <ul class="entry-list">
+          {% for post in site.posts %}
+          <li>
+            <a href="{{ post.url | relative_url }}">
+              <h3>{{ post.title }}</h3>
+              <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%B %Y' }}</time>
+            </a>
+          </li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% endif %}
 
       <section id="about" aria-labelledby="about-title">
         <h2 id="about-title">About</h2>
